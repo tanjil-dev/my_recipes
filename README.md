@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/TACIe8OL)
 # SDEV 2401 - Assignment 1 Templates, Urls, and Views
 
 This assignment is designed to help you understand the fundamentals of Django's templating system, URL routing, and views. You will learn how to create templates, set up URL patterns, and write views to handle requests and render responses.
