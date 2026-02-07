@@ -1,0 +1,21 @@
+{% extends "base_template.html" %}
+
+{% block title %}Recipes List{% endblock %}
+
+{% block content %}
+<div class="max-w-2xl mx-auto">
+    <h1 class="text-2xl font-bold mb-4">Recipes List</h1>
+    <p class="mb-4">Click on any of the recipes below to examine them</p>
+    <ul class="list-none pl-0">
+        {% for recipe in recipes %}
+            <li class="mb-2">
+                <a href="{% url 'recipe_detail' recipe.id %}" 
+                   class="inline-block px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <strong>{{ recipe.name }}</strong>
+                    <div>{{ recipe.description }}</div>
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

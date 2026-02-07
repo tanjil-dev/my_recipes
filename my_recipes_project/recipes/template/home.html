@@ -1,1 +1,13 @@
-{% extends "base_template.html"%}
+{% extends "base_template.html" %}
+
+{% block content %}
+<div class="max-w-2xl mx-auto">
+    <h1 class="text-2xl font-bold mb-4">Welcome to My Recipes</h1>
+    <p class="mb-4">Discover and share your favorite recipes!</p>
+    <!-- Button link to recipe list -->
+    <a href="{% url 'recipes_list' %}" 
+       class="inline-block px-6 py-3 bg-gray-500 text-white rounded-lg text-center hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400">
+       View Recipe List
+    </a>
+</div>
+{% endblock %}
