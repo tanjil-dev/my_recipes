@@ -5,16 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Insert blocks for your "javascript" and "css" below-->
+     {% block javascript %}{% endblock %}
+     {% block css %}{% endblock %}
 
     <title>
-        <!-- Create a block named "title" with the title below inside it.-->
-        My Recipes
+      <div class="max-w-2xl mx-auto">
+    <h1 class="text-2xl font-bold mb-4">Recipes List</h1>
+    <p class="mb-4">Click on any of the recipes below to examine them</p>
+    <!-- list of recipes here -->
+    </div>
+       
     </title>
   </head>
   <body>
     <header>
         <!-- Create a block named "header" block with the nav inside it-->
-
+        {% block header %}{% endblock %}
         <nav class="bg-gray-800 p-4">
             <div class="max-w-2xl mx-auto flex justify-between items-center">
                 <!-- Enter your jinja url for your home page here. -->
@@ -26,11 +32,15 @@
 
     </header>
     <main>
-        <!-- Insert your content block below -->
+       <div class="max-w-2xl mx-auto">
+    <h1 class="text-2xl font-bold mb-4">Welcome to My Recipes</h1>
+    <p class="mb-4">Discover and share your favorite recipes!</p>
+</div>
 
     </main>
     <footer>
         <!-- Insert your footer block below -->
+         {% block footer %}{% endblock %}
         <p class="text-center text-gray-500">
             &copy; 2025 My Recipes
         </p>
